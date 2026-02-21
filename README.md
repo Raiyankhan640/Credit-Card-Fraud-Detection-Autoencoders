@@ -54,3 +54,13 @@ This project is for educational and research purposes. Please check the dataset 
 
 - [Kaggle Credit Card Fraud Detection Dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud)
 - [PyTorch Documentation](https://pytorch.org/docs/stable/index.html)
+
+## Dataset
+
+The dataset used in this project is the [Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) available on Kaggle. It contains transactions made by credit cards in September 2013 by European cardholders. The dataset is highly imbalanced, with the positive class (frauds) accounting for only 0.172% of all transactions.
+
+### Features
+- **Time**: Number of seconds elapsed between this transaction and the first transaction in the dataset.
+- **Amount**: Transaction amount.
+- **V1-V28**: Principal components obtained with PCA.
+- **Class**: Target variable (0 for normal transactions, 1 for fraud).
